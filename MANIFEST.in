@@ -1,0 +1,3 @@
+recursive-include edb *.edgeql *.esdl *.py *.txt
+recursive-include tests *.edgeql *.esdl *.py
+include LICENSE README.md logo.svg
