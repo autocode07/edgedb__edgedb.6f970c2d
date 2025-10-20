@@ -1475,12 +1475,7 @@ class EdgeQLSourceGenerator(codegen.SourceGenerator):
             self.visit(node.options)
 
     def visit_Options(self, node):
-        for i, opt in enumerate(node.options.values()):
-            if i > 0:
-                self.write(' ')
-            self.write(opt.name)
-            if not isinstance(opt, qlast.Flag):
-                self.write(f' {opt.val}')
+        pass
 
     # SDL nodes
 
